@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Workout Tracker",
+    "slug": "workout-tracker-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "assetBundlePatterns": [
+      "**/*"
+    ]
+  }
+}
